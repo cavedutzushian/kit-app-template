@@ -17,6 +17,8 @@ template_name = "omni.usd_composer"
 
 
 [dependencies]
+"omni.kit.window.extensions" = {}
+"omni.kit.browser.asset" = {}
 "omni.activity.ui" = {}
 "omni.activity.usd_resolver" = {}
 "omni.anim.curve.bundle" = {}
@@ -318,6 +320,10 @@ Viewport.Viewport0.fillViewport = true
 
 [settings.persistent.rtx]
 mdltranslator.distillMaterial = true  # Render Preferences - Material Distilling ON
+
+
+[settings.persistent.simulation]
+defaultMetersPerUnit = 0.001
 
 
 [settings.rtx]
