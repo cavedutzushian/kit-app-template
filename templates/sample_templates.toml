@@ -1,34 +1,34 @@
 # -- USD Application Sample templates --
-[templates."omni_usd_composer"]
-class = "ApplicationTemplate"
-name = "USD Composer"
-url = "."
-subpath = "apps/usd_composer/omni.usd_composer.kit"
-variables.application_name = "my_company.my_usd_composer"
-variables.application_display_name = "My USD Composer"
-variables.version = "0.1.0"
-
-[[templates."omni_usd_composer".extensions]]
-template = "omni_usd_composer_setup"
-
-[[templates."omni_usd_composer".applications]]
-link_all = true
-
-
-# [templates."omni_usd_explorer"]
+# [templates."omni_usd_composer"]
 # class = "ApplicationTemplate"
-# name = "USD Explorer"
+# name = "USD Composer"
 # url = "."
-# subpath = "apps/usd_explorer/omni.usd_explorer.kit"
-# variables.application_name = "my_company.my_usd_explorer"
-# variables.application_display_name = "My USD Explorer"
+# subpath = "apps/usd_composer/omni.usd_composer.kit"
+# variables.application_name = "my_company.my_usd_composer"
+# variables.application_display_name = "My USD Composer"
 # variables.version = "0.1.0"
 
-# [[templates."omni_usd_explorer".extensions]]
-# template = "omni_usd_explorer_setup"
+# [[templates."omni_usd_composer".extensions]]
+# template = "omni_usd_composer_setup"
 
-# [[templates."omni_usd_explorer".applications]]
+# [[templates."omni_usd_composer".applications]]
 # link_all = true
+
+
+[templates."omni_usd_explorer"]
+class = "ApplicationTemplate"
+name = "USD Explorer"
+url = "."
+subpath = "apps/usd_explorer/omni.usd_explorer.kit"
+variables.application_name = "my_company.my_usd_explorer"
+variables.application_display_name = "My USD Explorer"
+variables.version = "0.1.0"
+
+[[templates."omni_usd_explorer".extensions]]
+template = "omni_usd_explorer_setup"
+
+[[templates."omni_usd_explorer".applications]]
+link_all = true
 
 
 # [templates."omni_usd_viewer"]
@@ -50,26 +50,26 @@ link_all = true
 # link_all = true
 
 
-[templates."omni_usd_composer_setup"]
-class = "SetupExtensionTemplate"
-name = "Omni USD Composer Setup"
-url = "."
-subpath = "extensions/usd_composer.setup/template"
-type = "setup"
-variables.extension_name = "my_company.my_usd_composer_setup_extension"
-variables.extension_display_name = "My USD Composer Setup Extension"
-variables.version = "0.1.0"
-
-
-# [templates."omni_usd_explorer_setup"]
+# [templates."omni_usd_composer_setup"]
 # class = "SetupExtensionTemplate"
-# name = "Omni USD Explorer Setup"
+# name = "Omni USD Composer Setup"
 # url = "."
-# subpath = "extensions/usd_explorer.setup/template"
+# subpath = "extensions/usd_composer.setup/template"
 # type = "setup"
-# variables.extension_name = "my_company.my_usd_explorer_setup_extension"
-# variables.extension_display_name = "My USD Explorer Setup Extension"
+# variables.extension_name = "my_company.my_usd_composer_setup_extension"
+# variables.extension_display_name = "My USD Composer Setup Extension"
 # variables.version = "0.1.0"
+
+
+[templates."omni_usd_explorer_setup"]
+class = "SetupExtensionTemplate"
+name = "Omni USD Explorer Setup"
+url = "."
+subpath = "extensions/usd_explorer.setup/template"
+type = "setup"
+variables.extension_name = "my_company.my_usd_explorer_setup_extension"
+variables.extension_display_name = "My USD Explorer Setup Extension"
+variables.version = "0.1.0"
 
 
 # [templates."omni_usd_viewer_setup"]
